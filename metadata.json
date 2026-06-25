@@ -1,0 +1,6 @@
+{
+  "name": "Games3D-Knd",
+  "description": "Plataforma futurista para venta de videojuegos, accesorios gamer y experiencias digitales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
